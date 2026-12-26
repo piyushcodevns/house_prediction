@@ -1,25 +1,13 @@
-print("Varanasi")
-temple = (
-    "Kashi Vishwanath Temple",
-    "Kaal Bhairav Temple",
-    "Annapurna Devi Temple",
-    "Sankat Mochan Hanuman Temple",
-    "Durga Kund Temple",
-)
-
-ghat = (
-    "Assi Ghat",
-    "Dashashwamedh Ghat",
-    "Manikarnika Ghat",
-    "Panchganga Ghat",
-    "Chet Singh Ghat",
-)
+from temple import currentmodel
+from ghat import ghatmodel
 
 enter = input("Enter ghat/temple: ").lower().strip()
 
-if enter == "ghat":
-    print(ghat)
-elif enter == "temple":
-    print(temple)
+if enter in currentmodel[0]:
+    print(currentmodel[1])
+
+elif enter in ghatmodel[0]:
+    print(ghatmodel[1])
+
 else:
     print("Not found")
