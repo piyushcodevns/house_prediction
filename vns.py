@@ -45,7 +45,7 @@ scores = {
     food_score: foodmodel[1],
 }
 
-pos_score=max(scores)
+pos_score = max(scores)
 
 if highest_score >= 0.3:
     print(scores[highest_score])
